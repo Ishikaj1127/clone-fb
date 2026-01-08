@@ -23,7 +23,7 @@
                         <input type="text" name="lname" placeholder="Surname" required>
                     </div>
                     <p style="margin: 0; color: #606770;">Date of Birth</p>
-                    <input type="date" name="dob" required>
+                    <input type="date" name="birthday" required>
                     <p style="margin: 0; color: #606770;">Gender</p>
                     <div style="display: flex; gap: 15px;"><label><input type="radio" name="gender" value="Male"
                                 style="height: 15px; width: 15px;">Male</label>

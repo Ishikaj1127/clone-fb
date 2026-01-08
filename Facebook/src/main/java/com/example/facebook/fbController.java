@@ -50,7 +50,7 @@ public class fbController extends HttpServlet {
             req.setAttribute("username", username);
             req.setAttribute("pass", pass);
             userFname = DatabaseUtil.userDetails(username);
-            req.setAttribute("firstName", userFname);
+            req.setAttribute("fname", userFname);
             userImage = DatabaseUtil.userImage(username);
             req.setAttribute("image", userImage);
             if (username.equals(LoginUser)) {

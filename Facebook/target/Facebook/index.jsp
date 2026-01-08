@@ -13,7 +13,7 @@
                 <h1>facebook</h1>
                 <p>Facebook helps you connect and share with the people in your life.</p>
             </div>
-            <div class="signup">
+            <div class="two">
                 <form method="post" action="login">
                     <input type="text" name="username" placeholder="Email address or phone number" required>
                     <input type="password" name="pass" placeholder="Password" required>
