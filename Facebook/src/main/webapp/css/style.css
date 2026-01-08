@@ -144,25 +144,21 @@
         padding-top: 10px;
     }
 
-    /*#fheader {
-        display: flex;
-        height: 30px;
-        gap: 100px;
-    }*/
-
     #flogo {
         display: flex;
-        gap: 20px;
+        gap: 40px;
     }
 
     #ficons {
         display: flex;
-        gap: 30px;
+        justify-content: center;
+        gap: 100px;
     }
 
     #ficons2 {
         display: flex;
-        gap: 10px;
+        justify-content: end;
+        gap: 55px;
     }
 
 }
