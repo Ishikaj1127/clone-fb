@@ -23,39 +23,7 @@
                         <input type="text" name="lname" placeholder="Surname" required>
                     </div>
                     <p style="margin: 0; color: #606770;">Date of Birth</p>
-                    <div name="dob" style="display: flex; gap: 15px;">
-                        <select name="dob-date" id="date" required>
-                            <option value="">Date</option>
-                            <% for(int date=1; date <=31; date++){ %>
-                                <option value="<%= date %>">
-                                    <%= date %>
-                                </option>
-                                <% } %>
-                        </select>
-                        <select name="dob-month" id="month" required>
-                            <option value="month">Month</option>
-                            <option value="1">January</option>
-                            <option value="2">February</option>
-                            <option value="3">March</option>
-                            <option value="4">April</option>
-                            <option value="5">May</option>
-                            <option value="6">June</option>
-                            <option value="7">July</option>
-                            <option value="8">August</option>
-                            <option value="9">September</option>
-                            <option value="10">October</option>
-                            <option value="11">November</option>
-                            <option value="12">December</option>
-                        </select>
-                        <select name="dob-year" id="year" required>
-                            <option value="">Year</option>
-                            <% for(int year=2026; year>=1950; year--){ %>
-                                <option value="<%= year %>">
-                                    <%= year %>
-                                </option>
-                                <% } %>
-                        </select>
-                    </div>
+                    <input type="date" name="dob" required>
                     <p style="margin: 0; color: #606770;">Gender</p>
                     <div style="display: flex; gap: 15px;"><label><input type="radio" name="gender" value="Male"
                                 style="height: 15px; width: 15px;">Male</label>
