@@ -147,6 +147,7 @@
     #flogo {
         display: flex;
         gap: 40px;
+        padding-top: 10px;
     }
 
     #ficons {

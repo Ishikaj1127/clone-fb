@@ -14,7 +14,8 @@
 
         <div id="flogo">
             <i class="fa-brands fa-facebook fa-2xl" style="color: #1c71d8;"></i>
-            <i class="fa-solid fa-magnifying-glass fa-xl" style="color: #9a9996;"></i>
+            <div style="border-radius: 50%; border: 1px solid #9a9996;"><i class="fa-solid fa-magnifying-glass fa-xl"
+                    style="color: #9a9996;"></i></div>
         </div>
         <div id="ficons">
             <i class="fa-regular fa-house fa-xl" style="color: #9a9996;"></i>
