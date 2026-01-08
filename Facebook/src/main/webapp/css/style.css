@@ -161,7 +161,7 @@
 
     #ficons2 {
         display: flex;
-        grid-area: 10px;
+        gap: 10px;
     }
 
 }
