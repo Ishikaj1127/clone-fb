@@ -146,16 +146,12 @@
 
     #fheader {
         height: 40px;
-    }
-
-    #flogo {
-        display: flex;
-        gap: 40px;
+        background-color: white;
     }
 
     .fa-2xl {
         font-size: 2rem;
-        line-height: 0;
+        line-height: 0 !important;
         vertical-align: 0em;
     }
 
@@ -167,14 +163,26 @@
 
     .fa-xl {
         font-size: 1.5rem;
-        line-height: 0;
+        line-height: 0 !important;
         vertical-align: 0;
     }
 
     #ficons2 {
         display: flex;
         justify-content: end;
-        gap: 55px;
+        gap: 45px;
+    }
+
+    #pic {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+    }
+
+    .sidebar {
+        display: flex;
+        gap: 10px;
+        align-items: center;
     }
 
 }

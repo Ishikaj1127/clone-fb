@@ -54,7 +54,7 @@ public class fbController extends HttpServlet {
             userImage = DatabaseUtil.userImage(username);
             req.setAttribute("image", userImage);
             if (username.equals(LoginUser)) {
-                req.getRequestDispatcher("home.jsp").forward(req, resp);
+                req.getRequestDispatcher("fb_home.jsp").forward(req, resp);
             } else {
                 req.getRequestDispatcher("index.jsp").forward(req, resp);
             }

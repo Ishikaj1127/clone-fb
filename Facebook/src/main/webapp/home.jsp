@@ -14,25 +14,46 @@
         <div id="fheader">
             <div id="flogo">
                 <i class="fa-brands fa-facebook fa-2xl" style="color: #1c71d8;"></i>
-                <i class="fa-solid fa-magnifying-glass fa-xl" style="color: #9a9996;"></i>
+                <i class="fa-solid fa-magnifying-glass fa-lg" style="color: #9a9996; margin-left: 30px;"></i>
             </div>
             <div id="ficons">
-                <i class="fa-regular fa-house fa-xl" style="color: #9a9996;"></i>
-                <i class="fa-brands fa-youtube fa-xl" style="color: #9a9996;"></i>
-                <i class="fa-solid fa-store fa-xl" style="color: #9a9996;"></i>
-                <i class="fa-regular fa-circle-user fa-xl" style="color: #9a9996;"></i>
-                <i class="fa-solid fa-list fa-xl" style="color: #9a9996;"></i>
+                <i class="fa-regular fa-house fa-lg" style="color: #9a9996;"></i>
+                <i class="fa-brands fa-youtube fa-lg" style="color: #9a9996;"></i>
+                <i class="fa-solid fa-store fa-lg" style="color: #9a9996;"></i>
+                <i class="fa-regular fa-circle-user fa-lg" style="color: #9a9996;"></i>
+                <i class="fa-solid fa-list fa-lg" style="color: #9a9996;"></i>
             </div>
             <div id="ficons2">
-                <i class="fa-solid fa-plus fa-xl" style="color: #9a9996;"></i>
-                <i class="fa-brands fa-facebook-messenger fa-xl" style="color: #000000;"></i>
-                <i class="fa-solid fa-bell fa-xl" style="color: #000000;"></i>
-                <i class="fa-solid fa-heart fa-xl" style="color: #000000;"></i>
+                <div id="pic"><img src="${image}" alt="" style="height: 30px; width: 30px; border-radius: 50%;">
+                    <p>${fname} ${lname}</p>
+                </div>
+                <i class="fa-solid fa-plus fa-lg" style="color: #9a9996;"></i>
+                <i class="fa-brands fa-facebook-messenger fa-lg" style="color: #000000;"></i>
+                <i class="fa-solid fa-bell fa-lg" style="color: #000000;"></i>
+                <i class="fa-solid fa-heart fa-lg" style="color: #000000;"></i>
             </div>
         </div>
         <div class="container">
-            <img src="${image}" alt="" style="height: 80px; width: 80px; border-radius: 50%;">
-            <h2> Hello ${fname}</h2>
+            <div class="sidebar">
+                <img src="${image}" alt="" style="height: 30px; width: 30px; border-radius: 50%;">
+                <p>${fname} ${lname}</p>
+            </div>
+            <div class="sidebar">
+                <i class="fa-brands fa-youtube fa-lg" style="color: #3898b8;"></i>
+                <p>Watch</p>
+            </div>
+            <div class="sidebar">
+                <i class="fa-regular fa-calendar fa-lg" style="color: #1c71d8;"></i>
+                <p>Events</p>
+            </div>
+            <div class="sidebar">
+                <i class="fa-solid fa-user-group fa-lg" style="color: #1c71d8;"></i>
+                <p>Friends</p>
+            </div>
+            <div class="sidebar">
+                <i class="fa-regular fa-clock fa-lg" style="color: #3584e4;"></i>
+                <p>Memories</p>
+            </div>
         </div>
     </body>
 
