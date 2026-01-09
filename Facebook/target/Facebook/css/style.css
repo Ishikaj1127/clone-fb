@@ -144,16 +144,31 @@
         padding-top: 10px;
     }
 
+    #fheader {
+        height: 40px;
+    }
+
     #flogo {
         display: flex;
         gap: 40px;
-        padding-top: 10px;
+    }
+
+    .fa-2xl {
+        font-size: 2rem;
+        line-height: 0;
+        vertical-align: 0em;
     }
 
     #ficons {
         display: flex;
         justify-content: center;
         gap: 100px;
+    }
+
+    .fa-xl {
+        font-size: 1.5rem;
+        line-height: 0;
+        vertical-align: 0;
     }
 
     #ficons2 {
